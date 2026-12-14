@@ -1,0 +1,163 @@
+[
+  {
+    "id": "R1",
+    "authors": "Ray, D. K., Gerber, J. S., MacDonald, G. K., & West, P. C.",
+    "year": 2015,
+    "title": "Climate variation explains a third of global crop yield variability",
+    "journal": "Nature Communications, 6, 5989",
+    "doi": "10.1038/ncomms6989",
+    "topic": "אקלים ויבול",
+    "passages": [
+      {
+        "id": "R1a",
+        "label": "שונות האקלים והיבול",
+        "text": "המחקר קושר שונות בין שנים בתנאי האקלים לשונות ביבולי גידולים ברחבי העולם. מדריך הפרויקט מציין טווח של כ־32–39 אחוז עבור גידולים שנבחנו, עם הבדלים בין אזורים.",
+        "keywords": "אקלים גשם משקעים יבול יבולים חיטה עונת גידול שונות טמפרטורה climate weather rainfall precipitation wheat crop yield variability"
+      },
+      {
+        "id": "R1b",
+        "label": "מה אפשר להסיק לפרויקט",
+        "text": "הקשר בין אקלים ליבול מסביר את הצורך במדידות גשם אמינות. בפרויקט Rainfall נבחנת התאמה של מוצרי נתונים למדידות תחנה. השוואה זו אינה אומדת את התרומה של הגשם ליבול.",
+        "keywords": "למה חשוב גשם לחיטת בעל חקלאות יובש יבול סיבתיות rainfed wheat agriculture impact yield"
+      }
+    ]
+  },
+  {
+    "id": "R2",
+    "authors": "Beck, H. E., et al.",
+    "year": 2019,
+    "title": "Daily evaluation of 26 precipitation datasets using Stage-IV gauge-radar data for the CONUS",
+    "journal": "Hydrology and Earth System Sciences, 23, 207–224",
+    "doi": "10.5194/hess-23-207-2019",
+    "topic": "הערכת משקעים",
+    "passages": [
+      {
+        "id": "R2a",
+        "label": "השוואת מוצרים בקנה מידה יומי",
+        "text": "המחקר השווה 26 מוצרי משקעים בקנה מידה יומי בארצות הברית הרציפה, מול נתוני הייחוס Stage IV המשלבים מכ״ם ומדי גשם. המערך הוא דוגמה להשוואה של מוצרים מול ייחוס משותף.",
+        "keywords": "איך להשוות השוואת מאגרי גשם דיוק יומי מדדים תחנות מכמ מכ״ם ייחוס MAE KGE daily evaluation Stage IV gauges error validation reference"
+      },
+      {
+        "id": "R2b",
+        "label": "התאמה למחקר חיטת הבעל",
+        "text": "בפרויקט נשתמש בימי תחנה זהים לכל המוצרים ונפריד בין דיוק יומי לדיוק בסכומים. מסקנות מאזור אחד ומייחוס מכ״ם ותחנות אינן קובעות את הדירוג של מוצרי גשם בעונות החיטה הנבדקות כאן.",
+        "keywords": "מאגר מוצר דירוג התאמה מרחבית זמן יום תחנה חפיפה עצמאות איכות בדיקת מדידה השוואה point grid timing gauge dependence precipitation"
+      }
+    ]
+  },
+  {
+    "id": "R3",
+    "authors": "Gebrechorkos, S. H., et al.",
+    "year": 2024,
+    "title": "Global-scale evaluation of precipitation datasets for hydrological modelling",
+    "journal": "Hydrology and Earth System Sciences, 28, 3099–3118",
+    "doi": "10.5194/hess-28-3099-2024",
+    "topic": "הערכת משקעים",
+    "passages": [
+      {
+        "id": "R3a",
+        "label": "ביצועים לפי אזור וסולם זמן",
+        "text": "בהערכה ההידרולוגית הגלובלית נמצא שהביצועים משתנים בין אזורים וסולמות זמן. התוצאות תומכות בבחירה של מוצר לפי מקום ושימוש, משום שמוצר יחיד לא הוביל בכל המקומות.",
+        "keywords": "דירוג הכי מדויק הכי טוב מוצר משקעים מאגר מאגרים איזור אזור אזורים זמני גלובלי דיוק יומי עונתי hydrology global ranking best product region scale"
+      },
+      {
+        "id": "R3b",
+        "label": "מה שונה בהערכה חקלאית",
+        "text": "המחקר ההידרולוגי בודק תוצאות של מודל זרימה. מחקר Rainfall שואל שאלה אחרת: באיזו מידה כל מוצר מתאים למדידות הגשם בשטחי חיטת בעל ובחלונות עונתיים מקומיים.",
+        "keywords": "נהרות זרימה אגני ניקוז חקלאות תחנה תחנות חיטת בעל גידול דיוק אזורי runoff streamflow wheat validation"
+      }
+    ]
+  },
+  {
+    "id": "R4",
+    "authors": "Abbas, A., Yang, Y., Pan, M., et al.",
+    "year": 2026,
+    "title": "Comprehensive Global Assessment of 24 Gridded Precipitation Datasets Across 18 428 Catchments Using Hydrological Modeling",
+    "journal": "Hydrology and Earth System Sciences, 30, 3399–3423",
+    "doi": "10.5194/hess-30-3399-2026",
+    "topic": "הערכת משקעים",
+    "passages": [
+      {
+        "id": "R4a",
+        "label": "הערכה רחבה לפי אגני ניקוז",
+        "text": "המחקר משווה 24 מוצרי משקעים מרושתים ב־18,428 אגני ניקוז בעזרת מודל הידרולוגי. מבנה ההערכה מדגים השוואה במספר רב של יחידות מרחביות.",
+        "keywords": "מודל הידרולוגי אגני ניקוז מאגרי משקעים השוואה גלובלית basin catchments hydrological modeling gridded datasets"
+      },
+      {
+        "id": "R4b",
+        "label": "הקשר לשאלת המחקר",
+        "text": "תוצאות של מודל באגן ניקוז מספקות הקשר להשוואת מוצרים. כדי להכריע לגבי גשם בחיטת בעל צריך לאמוד שגיאות מול תחנות בתוך האזורים ועונות הגידול שנבחרו.",
+        "keywords": "הבדל מדידה תחנות גשם חיטה חקלאות הערכה עונתית dry rainfed growing season rain gauges"
+      }
+    ]
+  },
+  {
+    "id": "R5",
+    "authors": "Kebede, E. A., et al.",
+    "year": 2025,
+    "title": "A global open-source dataset of monthly irrigated and rainfed cropped areas (MIRCA-OS) for the 21st century",
+    "journal": "Scientific Data, 12, 208",
+    "doi": "10.1038/s41597-024-04313-w",
+    "topic": "מסכות ואזורי חיטה",
+    "passages": [
+      {
+        "id": "R5a",
+        "label": "הפרדת שטחי בעל והשקיה",
+        "text": "מאגר MIRCA-OS מתאר שטחים חקלאיים מושקים ושטחי בעל בחלוקה חודשית. הוא מקור אפשרי להבחנה בין אזורים הנשענים על גשם לבין אזורים שבהם יש השקיה.",
+        "keywords": "השקיה השקייה מסכה חיטה חיטת בעל MIRCA OS מאפייני תא rainfed irrigated irrigation crop mask MapSPAM GMIA"
+      },
+      {
+        "id": "R5b",
+        "label": "סף גידול בפרויקט",
+        "text": "במחברת הפרויקט מסכת הבסיס משתמשת בשטח חיטת בעל מ־MapSPAM ובשיעור שטח מצויד להשקיה מ־GMIA. MIRCA-OS מוצע במדריך כמקור חלופי. ערכי סף של 10 אחוז הם הגדרת הפרויקט.",
+        "keywords": "שיעור אחוז עשר סף ספי מסכה חישוב רגישות חיטה השקיה threshold percentage sensitivity"
+      }
+    ]
+  },
+  {
+    "id": "R6",
+    "authors": "Jeong, J. H., et al.",
+    "year": 2016,
+    "title": "Random Forests for Global and Regional Crop Yield Predictions",
+    "journal": "PLOS ONE, 11(6), e0156571",
+    "doi": "10.1371/journal.pone.0156571",
+    "topic": "מסכות ואזורי חיטה",
+    "passages": [
+      {
+        "id": "R6a",
+        "label": "חלוקה לאזורי חיטה",
+        "text": "איור 1A של המחקר מציג 12 סביבות חיטה עולמיות. החלוקה היא אפשרות לתיחום מחקר לפי תנאי גידול. גרסת הפרויקט הנוכחית משתמשת בשלושה אזורים מנהליים.",
+        "keywords": "אזור איזור קנזס בואנוס איירס ניו סאות ויילס גבולות סביבות חיטה מפת מפה mega environment wheat regions boundaries Jeong"
+      },
+      {
+        "id": "R6b",
+        "label": "תחום היישום במאמר",
+        "text": "המאמר עוסק בחיזוי יבול של גידולים באמצעות יערות אקראיים. במסגרת Rainfall האיור מספק רעיון לחלוקה אזורית לבדיקת משקעים.",
+        "keywords": "יבול חיזוי יערות אקראיים מודל אזור חיטה random forests crop yield prediction"
+      }
+    ]
+  },
+  {
+    "id": "R7",
+    "authors": "Sacks, W. J., et al.",
+    "year": 2010,
+    "title": "Crop planting dates: an analysis of global patterns",
+    "journal": "Global Ecology and Biogeography",
+    "doi": "",
+    "topic": "לוח גידול",
+    "passages": [
+      {
+        "id": "R7a",
+        "label": "תאריכי זריעה משתנים במרחב",
+        "text": "המאמר עוסק בדפוסים עולמיים של מועדי זריעה. לוח מקומי עוזר להגדיר עבור כל תחנה אילו ימי גשם שייכים לעונת הגידול, גם אם העונה עוברת בין שתי שנים.",
+        "keywords": "זריעה הבשלה קציר לוח גידול תאריכי תאריכים עונת חיטה חורף אביב GGCMI planting dates crop calendar sowing maturity season"
+      },
+      {
+        "id": "R7b",
+        "label": "ארבע תקופות מקומיות",
+        "text": "בפרויקט משתמשים בלוח GGCMI לחיטת בעל ומחלקים את העונה המקומית ל־P1–P4. חלוקה לפי תאריכים מאפשרת להשוות תקופות יחסיות בין אזורים. מועדי פריחה בפועל דורשים תצפיות נוספות.",
+        "keywords": "P1 P2 P3 P4 רבעי תקופות עונת עונה גשם רצף יבש פריחה גידול season periods quarter dry spell flowering winter wheat"
+      }
+    ]
+  }
+]
